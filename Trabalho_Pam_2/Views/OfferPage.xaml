@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Trabalho_Pam_2.Views.OfferPage"
+             Title="OfferPage"
+             BackgroundColor="#111122"
+             Padding="16">
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <Style x:Key="RoundedEntryFrame" TargetType="Frame">
+                <Setter Property="CornerRadius" Value="24" />
+                <Setter Property="HasShadow" Value="False" />
+                <Setter Property="Padding" Value="10,6" />
+                <Setter Property="BackgroundColor" Value="White" />
+                <Setter Property="BorderColor" Value="#A14AFF" />
+                <Setter Property="HorizontalOptions" Value="Fill" />
+                <Setter Property="HeightRequest" Value="46" />
+            </Style>
+
+            <Style x:Key="LabelField" TargetType="Label">
+                <Setter Property="TextColor" Value="White" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="FontSize" Value="16" />
+                <Setter Property="Margin" Value="4,8,0,4" />
+                <Setter Property="HorizontalTextAlignment" Value="Center"/>
+            </Style>
+
+            <Style x:Key="LabelField2" TargetType="Label">
+                <Setter Property="TextColor" Value="White" />
+                <Setter Property="FontSize" Value="16" />
+                <Setter Property="Margin" Value="4,8,0,4" />
+            </Style>
+
+            <Style x:Key="PageTitle" TargetType="Label">
+                <Setter Property="FontSize" Value="56" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="TextColor" Value="#FFD12A" />
+                <Setter Property="HorizontalTextAlignment" Value="Center" />
+                <Setter Property="Margin" Value="0,10,0,8" />
+            </Style>
+
+            <Style x:Key="SubTitle" TargetType="Label">
+                <Setter Property="FontSize" Value="36"/>
+                <Setter Property="FontAttributes" Value="Bold"/>
+                <Setter Property="TextColor" Value="White" />
+                <Setter Property="HorizontalTextAlignment" Value="Center" />
+                <Setter Property="Margin" Value="0,10,0,8" />
+            </Style>
+
+            <Style x:Key="Offers" TargetType="Label">
+                <Setter Property="FontSize" Value="35"/>
+                <Setter Property="FontAttributes" Value="Bold"/>
+                <Setter Property="TextColor" Value="White" />
+                <Setter Property="HorizontalTextAlignment" Value="Center" />
+                <Setter Property="Margin" Value="0,10,0,8" />
+            </Style>
+        </ResourceDictionary>
+    </ContentPage.Resources>
+
+    <ScrollView>
+        <VerticalStackLayout>
+            <Grid ColumnDefinitions="Auto,*,Auto" VerticalOptions="Start" ColumnSpacing="0">
+                <Label Text="🍣" FontSize="28" VerticalOptions="Center" />
+                <Label Grid.Column="1" Text="Kawaii Sushi" 
+                   FontSize="30" 
+                   FontAttributes="Bold" 
+                   HorizontalTextAlignment="Center"
+                   VerticalOptions="Center"
+                   TextColor="#FFD12A" />
+                <Label Grid.Column="2" Text="≡" FontSize="26" VerticalOptions="Center" HorizontalTextAlignment="End" TextColor="White"></Label>
+            </Grid>
+
+            <Label Text="Sua reserva foi efetuada!" FontSize="30" 
+                   FontAttributes="Bold" 
+                   HorizontalTextAlignment="Center"
+                   VerticalOptions="Center"
+                   TextColor="#FFD12A" 
+                   Margin="0,40,0,0"
+                   FontFamily="Roboto"
+                   />
+
+            <Label Text="Unidade"                       Style="{StaticResource LabelField}"/>
+
+            <Label Text="Rua Anime, 123 - Japantown"    Style="{StaticResource LabelField}"/>
+
+            <Label Text="Tel: (11) 94567-8901"          Style="{StaticResource LabelField}"/>
+
+            <Grid RowDefinitions="Auto,*,*" VerticalOptions="Start">
+                <Label Text="VOCÊ TEM" Style="{StaticResource Offers}" />
+                <Label Text="1" Style="{StaticResource Offers}" Grid.Row="1" FontSize="100"/>
+                <Label Text="OFERTA DISPONÍVEL" Style="{StaticResource Offers}" Grid.Row="2"/>
+            </Grid>
+
+            <Button Text="Ver ofertas"
+                BackgroundColor="#FFD400"
+                TextColor="#222222"
+                FontAttributes="Bold"
+                FontSize="24"
+                CornerRadius="28"
+                Margin="0,12,0,60"
+                HorizontalOptions="Center"
+                WidthRequest="300" />
+
+            <Label Text="Sobre a reserva" Style="{StaticResource Offers}" Margin="0,0,0,20"/>
+
+            <Grid RowDefinitions="*, *, *" HorizontalOptions="FillAndExpand" MaximumWidthRequest="500">
+                <Grid ColumnDefinitions="*, *" ColumnSpacing="8">
+                    <Label Text="Total Pessoas" Style="{StaticResource LabelField2}" HorizontalOptions="Start"/>
+                    <Label Text="x" Grid.Column="1" Style="{StaticResource LabelField2}" HorizontalOptions="End"/>
+                </Grid>
+                <Grid ColumnDefinitions="*, *" Grid.Row="1">
+                    <Label Text="Data/Hora" Style="{StaticResource LabelField2}" HorizontalOptions="Start"/>
+                    <Label Text="dd/mm/yyyy" Grid.Column="1" Style="{StaticResource LabelField2}" HorizontalOptions="End"/>
+                </Grid>
+                <Grid ColumnDefinitions="*, *" Grid.Row="2">
+                    <Label Text="E-mail p/ confirmação" Style="{StaticResource LabelField2}" HorizontalOptions="Start"/>
+                    <Label Text="exemplo@gmail.com" Grid.Column="1" Style="{StaticResource LabelField2}" HorizontalOptions="End" />
+                </Grid>
+            </Grid>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

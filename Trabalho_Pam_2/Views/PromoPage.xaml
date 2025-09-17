@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Trabalho_Pam_2.Views.PromoPage"
+             Title="PromoPage">
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <Style x:Key="RoundedEntryFrame" TargetType="Frame">
+                <Setter Property="CornerRadius" Value="24" />
+                <Setter Property="HasShadow" Value="False" />
+                <Setter Property="Padding" Value="10,6" />
+                <Setter Property="BackgroundColor" Value="White" />
+                <Setter Property="BorderColor" Value="#A14AFF" />
+                <Setter Property="HorizontalOptions" Value="Fill" />
+                <Setter Property="HeightRequest" Value="46" />
+            </Style>
+
+            <Style x:Key="LabelField" TargetType="Label">
+                <Setter Property="TextColor" Value="White" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="FontSize" Value="16" />
+                <Setter Property="Margin" Value="4,8,0,4" />
+                <Setter Property="HorizontalTextAlignment" Value="Center"/>
+            </Style>
+
+            <Style x:Key="LabelField2" TargetType="Label">
+                <Setter Property="TextColor" Value="White" />
+                <Setter Property="FontSize" Value="16" />
+                <Setter Property="Margin" Value="4,8,0,4" />
+            </Style>
+
+            <Style x:Key="PageTitle" TargetType="Label">
+                <Setter Property="FontSize" Value="56" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="TextColor" Value="#FFD12A" />
+                <Setter Property="HorizontalTextAlignment" Value="Center" />
+                <Setter Property="Margin" Value="0,10,0,8" />
+            </Style>
+
+            <Style x:Key="SubTitle" TargetType="Label">
+                <Setter Property="FontSize" Value="36"/>
+                <Setter Property="FontAttributes" Value="Bold"/>
+                <Setter Property="TextColor" Value="White" />
+                <Setter Property="HorizontalTextAlignment" Value="Center" />
+                <Setter Property="Margin" Value="0,10,0,8" />
+            </Style>
+
+            <Style x:Key="Offers" TargetType="Label">
+                <Setter Property="FontSize" Value="35"/>
+                <Setter Property="FontAttributes" Value="Bold"/>
+                <Setter Property="TextColor" Value="White" />
+                <Setter Property="HorizontalTextAlignment" Value="Center" />
+                <Setter Property="Margin" Value="0,10,0,8" />
+            </Style>
+        </ResourceDictionary>
+    </ContentPage.Resources>
+
+    <ScrollView>
+        <VerticalStackLayout>
+            <Grid ColumnDefinitions="Auto,*,Auto" VerticalOptions="Start" ColumnSpacing="0">
+                <Label Text="🍣" FontSize="28" VerticalOptions="Center" />
+                <Label Grid.Column="1" Text="Kawaii Sushi" 
+                       FontSize="30" 
+                       FontAttributes="Bold" 
+                       HorizontalTextAlignment="Center"
+                       VerticalOptions="Center"
+                       TextColor="#FFD12A" />
+                <Label Grid.Column="2" Text="≡" FontSize="26" VerticalOptions="Center" HorizontalTextAlignment="End" TextColor="White"></Label>
+            </Grid>
+
+            <Label Text="Promoções" FontSize="30" 
+                   FontAttributes="Bold" 
+                   HorizontalTextAlignment="Center"
+                   VerticalOptions="Center"
+                   TextColor="#FFD12A" 
+                   Margin="0,40,0,30"
+                   FontFamily="Roboto"
+                   />
+
+            <Grid RowDefinitions="*,*,*" MaximumWidthRequest="600">
+                <Grid ColumnDefinitions="*,*" Grid.Row="0" Margin="20">
+                    <Button BackgroundColor="White" WidthRequest="200" HeightRequest="200" Grid.Column="0"></Button>
+                    <Button BackgroundColor="White" WidthRequest="200" HeightRequest="200" Grid.Column="1"></Button>
+                </Grid>
+                    <Label Text="+" FontSize="70" Grid.Row="1" Style="{StaticResource LabelField}"/>
+                <Grid ColumnDefinitions="*,*" Grid.Row="2" Margin="20">
+                    <Button BackgroundColor="White" WidthRequest="200" HeightRequest="200" Grid.Column="0"></Button>
+                    <Button BackgroundColor="White" WidthRequest="200" HeightRequest="200" Grid.Column="1"></Button>
+                </Grid>
+            </Grid>
+
+            <Grid RowDefinitions="*,*,*,*,*" Padding="1">
+                <Label Text="TUDO INCLUSO" Grid.Row="0" Style="{StaticResource PageTitle}" TextColor="Red" FontSize="34" Margin="10"/>
+                <Label Text="DE R$ 199,90" Grid.Row="1" Style="{StaticResource PageTitle}" TextColor="White" FontSize="34" Margin="10"/>
+                <Label Text="POR APENAS" Grid.Row="2" Style="{StaticResource PageTitle}" TextColor="White" FontSize="34" Margin="10"/>
+                <Label Text="R$ 149,90" Grid.Row="3" Style="{StaticResource PageTitle}" TextColor="Green" FontSize="34" Margin="10"/>
+            </Grid>
+
+            <Button Text="Resgatar oferta"
+                    BackgroundColor="#FFD400"
+                    TextColor="#222222"
+                    FontAttributes="Bold"
+                    FontSize="24"
+                    CornerRadius="28"
+                    Margin="0,12,0,60"
+                    HorizontalOptions="Center"
+                    WidthRequest="300" />
+
+            <Label Text="Voltar para Home" Style="{StaticResource LabelField}" TextColor="gray"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

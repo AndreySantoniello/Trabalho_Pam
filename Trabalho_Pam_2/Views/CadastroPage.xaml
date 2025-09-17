@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Trabalho_Pam_2.Views.CadastroPage"
+             Title="Reserva"
+             BackgroundColor="#0B0B14"
+             Padding="16">
+    <ContentPage.Resources>
+        <ResourceDictionary>
+            <!-- Estilo para campos: Frame branco com borda roxa arredondada -->
+            <Style x:Key="RoundedEntryFrame" TargetType="Frame">
+                <Setter Property="CornerRadius" Value="24" />
+                <Setter Property="HasShadow" Value="False" />
+                <Setter Property="Padding" Value="10,6" />
+                <Setter Property="BackgroundColor" Value="White" />
+                <Setter Property="BorderColor" Value="#A14AFF" />
+                <Setter Property="HorizontalOptions" Value="FillAndExpand" />
+                <Setter Property="HeightRequest" Value="46" />
+            </Style>
+
+            <Style x:Key="LabelField" TargetType="Label">
+                <Setter Property="TextColor" Value="White" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="FontSize" Value="14" />
+                <Setter Property="Margin" Value="4,8,0,4" />
+            </Style>
+
+            <Style x:Key="PageTitle" TargetType="Label">
+                <Setter Property="FontSize" Value="28" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="TextColor" Value="#FFD12A" />
+                <Setter Property="HorizontalTextAlignment" Value="Center" />
+                <Setter Property="Margin" Value="0,10,0,8" />
+            </Style>
+        </ResourceDictionary>
+    </ContentPage.Resources>
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="20">
+            <!-- Top bar: ícone + título + menu -->
+            <Grid ColumnDefinitions="Auto,*,Auto" VerticalOptions="Start">
+                <Label Text="🍣" FontSize="28" VerticalOptions="Center" />
+                <Label Grid.Column="1" Text="Kawaii Sushi"
+                       FontSize="26"
+                       FontAttributes="Bold"
+                       HorizontalTextAlignment="Center"
+                       VerticalOptions="Center"
+                       TextColor="#FFD12A" />
+                <Label Grid.Column="2" Text="≡" FontSize="26" VerticalOptions="Center" HorizontalTextAlignment="End" TextColor="White"/>
+            </Grid>
+
+            <Label Text="Faça sua reserva" Style="{StaticResource PageTitle}" />
+
+            <!-- Formulário -->
+            <VerticalStackLayout Spacing="18" Padding="0,6,0,0">
+                <!-- Nome completo -->
+                <Label Text="Nome completo" Style="{StaticResource LabelField}" />
+                <Frame Style="{StaticResource RoundedEntryFrame}">
+                    <Entry Placeholder="Digite seu nome"
+                           BackgroundColor="Transparent"
+                           TextColor="#222"
+                           FontSize="16"
+                           PlaceholderColor="#8B8B8B" />
+                </Frame>
+
+                <!-- E-mail -->
+                <Label Text="E-mail" Style="{StaticResource LabelField}" />
+                <Frame Style="{StaticResource RoundedEntryFrame}">
+                    <Entry Placeholder="Digite seu e-mail"
+                           BackgroundColor="Transparent"
+                           TextColor="#222"
+                           FontSize="16"
+                           Keyboard="Email"
+                           PlaceholderColor="#8B8B8B" />
+                </Frame>
+
+                <!-- Telefone -->
+                <Label Text="Telefone" Style="{StaticResource LabelField}" />
+                <Frame Style="{StaticResource RoundedEntryFrame}">
+                    <Entry Placeholder="Digite seu telefone"
+                           BackgroundColor="Transparent"
+                           TextColor="#222"
+                           FontSize="16"
+                           Keyboard="Telephone"
+                           PlaceholderColor="#8B8B8B" />
+                </Frame>
+
+                <!-- Data/Hora -->
+                <Label Text="Data/Hora" Style="{StaticResource LabelField}" />
+                <Frame Style="{StaticResource RoundedEntryFrame}">
+                    <Entry Placeholder="Escolha data/hora"
+                           BackgroundColor="Transparent"
+                           TextColor="#222"
+                           FontSize="16"
+                           PlaceholderColor="#8B8B8B" />
+                </Frame>
+
+                <!-- Número de pessoas -->
+                <Label Text="Número de pessoas" Style="{StaticResource LabelField}" />
+                <Frame Style="{StaticResource RoundedEntryFrame}">
+                    <Entry Placeholder="Informe o número"
+                           BackgroundColor="Transparent"
+                           TextColor="#222"
+                           FontSize="16"
+                           Keyboard="Numeric"
+                           PlaceholderColor="#8B8B8B" />
+                </Frame>
+
+                <!-- Botão de confirmação -->
+                <Button Text="Confirmar reserva"
+                        BackgroundColor="#FFD400"
+                        TextColor="#222222"
+                        FontAttributes="Bold"
+                        FontSize="18"
+                        CornerRadius="28"
+                        Padding="14,10"
+                        Margin="0,12,0,24"
+                        HorizontalOptions="Center"
+                        WidthRequest="280" />
+            </VerticalStackLayout>
+
+            <BoxView HeightRequest="24" Color="Transparent" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
